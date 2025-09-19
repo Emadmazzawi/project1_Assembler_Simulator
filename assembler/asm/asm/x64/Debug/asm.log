@@ -1,0 +1,5 @@
+﻿  asm.c
+C:\Users\emadm\OneDrive\שולחן העבודה\314744996\assembler\asm\asm\asm.c(278,9): warning C4090: 'function': different 'const' qualifiers
+C:\Users\emadm\OneDrive\שולחן העבודה\314744996\assembler\asm\asm\asm.c(303,19): warning C4090: 'function': different 'const' qualifiers
+C:\Users\emadm\OneDrive\שולחן העבודה\314744996\assembler\asm\asm\asm.c(374,1): warning C4715: 'encodeCommand': not all control paths return a value
+  asm.vcxproj -> C:\Users\emadm\OneDrive\שולחן העבודה\314744996\assembler\asm\x64\Debug\asm.exe
